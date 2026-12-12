@@ -1,27 +1,27 @@
 Sub Training()
- Dim InputStartRow As Integer
- Dim OutputStartRow As Integer
- Dim InputSheetName As String
- Dim CalculationsSheetName As String
- Dim OutputSheetName As String
+    Dim InputStartRow As Integer
+    Dim OutputStartRow As Integer
+    Dim InputSheetName As String
+    Dim CalculationsSheetName As String
+    Dim OutputSheetName As String
 
- InputStartRow = 2
- OutputStartRow = 2
- InputSheetName = "Inputs"
- CalculationsSheetName = "Calculations"
- OutputSheetName = "Output"
+    InputStartRow = 2
+    OutputStartRow = 2
+    InputSheetName = "Inputs"
+    CalculationsSheetName = "Calculations"
+    OutputSheetName = "Output"
  
 
 
- Do While Not IsEmpty(Worksheets(InputSheetName).Range("A" & InputStartRow).Value)
+    Do While Not IsEmpty(Worksheets(InputSheetName).Range("A" & InputStartRow).Value)
 
- Worksheets(CalculationsSheetName).Range("A2").Value = Worksheets(InputSheetName).Range("A" & InputStartRow).Value
+    Worksheets(CalculationsSheetName).Range("A2").Value = Worksheets(InputSheetName).Range("A" & InputStartRow).Value
 
- Worksheets(OutputSheetName).Range("A" & OutputStartRow) = Worksheets(CalculationsSheetName).Range("E2")
+    Worksheets(OutputSheetName).Range("A" & OutputStartRow) = Worksheets(CalculationsSheetName).Range("E2")
 
- InputStartRow = InputStartRow + 1
- OutputStartRow = OutputStartRow + 1
+    InputStartRow = InputStartRow + 1
+    OutputStartRow = OutputStartRow + 1
 
- Loop
+    Loop
 
 End Sub
