@@ -1,22 +1,22 @@
-Sub Test()
+Sub Training()
 
-Dim InputCell As Integer
-Dim OutputCell As Integer
+    Dim InputStartRow As Integer
+    Dim OutputCellRow As Integer
 
-InputCell = 2
-OutputCell = 2
+    InputStartRow = 2
+    OutputCellRow = 2
 
 
-Do While Not IsEmpty(Worksheets(1).Range("A" & InputCell).Value)
+    Do While Not IsEmpty(Worksheets("Input").Range("A" & InputStartRow).Value)
 
-    Worksheets(2).Range("A2").Value = Worksheets(1).Range("A" & InputCell).Value
+        Worksheets("Calculations").Range("A2").Value = Worksheets("Input").Range("A" & InputStartRow).Value
 
-    Worksheets(3).Range("A" & OutputCell) = Worksheets(2).Range("E2")
+        Worksheets("Output").Range("A" & OutputCellRow) = Worksheets(2).Range("E2")
 
-    InputCell = InputCell + 1
-    OutputCell = OutputCell + 1
+        InputStartRow = InputStartRow + 1
+        OutputCellRow = OutputCellRow + 1
 
-Loop
+    Loop
 
 End Sub
 
