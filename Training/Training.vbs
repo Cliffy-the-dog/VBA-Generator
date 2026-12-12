@@ -15,12 +15,12 @@ Sub Training()
 
     Do While Not IsEmpty(Worksheets(InputSheetName).Range("A" & InputStartRow).Value)
 
-    Worksheets(CalculationsSheetName).Range("A2").Value = Worksheets(InputSheetName).Range("A" & InputStartRow).Value
+        Worksheets(CalculationsSheetName).Range("A2").Value = Worksheets(InputSheetName).Range("A" & InputStartRow).Value
 
-    Worksheets(OutputSheetName).Range("A" & OutputStartRow) = Worksheets(CalculationsSheetName).Range("E2")
+        Worksheets(OutputSheetName).Range("A" & OutputStartRow) = Worksheets(CalculationsSheetName).Range("E2")
 
-    InputStartRow = InputStartRow + 1
-    OutputStartRow = OutputStartRow + 1
+        InputStartRow = InputStartRow + 1
+        OutputStartRow = OutputStartRow + 1
 
     Loop
 
