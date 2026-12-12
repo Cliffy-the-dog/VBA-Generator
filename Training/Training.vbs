@@ -1,3 +1,6 @@
+' Script to go through all input rows, do the computation
+' and copy the result to the corresponding row in the output
+' sheet.
 Sub Training()
     Dim InputStartRow As Integer
     Dim OutputStartRow As Integer
